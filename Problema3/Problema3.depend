@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1756947404 source:d:\oop\problema3\main.cpp
+	<iostream>
+	<vector>
+	<memory>
+	<string>
+
